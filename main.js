@@ -88,7 +88,7 @@ const center = L.latLng(home),
     map.unproject(map.project(center, 17).subtract([850, 850]), 17),
     map.unproject(map.project(center, 17).add([850, 850]), 17),
   );
-const paper = L.imageOverlay("/world.png", bounds),
+const paper = L.imageOverlay("./world.png", bounds),
   streets = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution:
