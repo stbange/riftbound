@@ -1,0 +1,27 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.mjs",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "h3-js": "^4.5.0",
+    "leaflet": "^1.9.4",
+    "lucide": "^1.95.0",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.5"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
